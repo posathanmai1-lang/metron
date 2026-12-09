@@ -1,5 +1,5 @@
 # Security
 
-Use GitHub’s [private vulnerability reporting form](https://github.com/posathanmai1-lang/metron/security/advisories/new) to report suspected vulnerabilities in the demo or the Android app.
+To report a vulnerability in Metron, use [GitHub private vulnerability reporting](https://github.com/posathanmai1-lang/metron/security/advisories/new).
 
-Include the affected version or commit, the impact you observed and enough context to investigate using fictional data. Redact credentials, session tokens, contact numbers and academic records from all attachments. Keep reports private while the issue is investigated.
+Include the app version, the affected feature and enough detail to investigate. Use fictional data in examples and redact credentials, contact numbers, session tokens and student records.
