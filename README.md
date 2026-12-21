@@ -12,14 +12,18 @@
   <a href="https://github.com/posathanmai1-lang/metron/releases/latest">All APK variants and release notes</a>
 </p>
 
-Open the downloaded file and tap **Install**. Then open Metron and sign in with your My Camu account.
+Open the downloaded APK and tap **Install**. If GitHub prompts you to sign in before downloading, use an account with access to this repository.
 
 If Android asks for permission, allow your browser or file manager to install this APK. You can turn that permission off again after installation. [Android installation help](https://support.google.com/android/answer/9457058)
 
 ## About Metron
 
-Metron is an independent student project that makes attendance and timetables easier to check and helps students find campus opportunities. It displays academic information from your My Camu account. Check My Camu or your institution for official records and notices.
+Metron is an independent student project for attendance, timetables, and campus opportunities. The Android release uses your My Camu sign-in to display your academic information. Check My Camu or your institution for official records and notices.
 
 Rights in the Camu platform and branding belong to Camu and its licensors. Your institution manages its academic records. Use your own account and follow your institution’s policies and [Camu’s terms](https://camudigitalcampus.com/terms-conditions/).
+
+## Campus Squads
+
+Ask your campus organizer for a one-time invitation code. Sign in to Metron, then open **Squad → Campus Squads → Enter invitation code**. Codes expire after seven days.
 
 [Report a security issue privately](https://github.com/posathanmai1-lang/metron/security/advisories/new)
